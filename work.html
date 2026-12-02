@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808"><title>My Work | Abishek</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><script src="config.js"></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html">ABISHEK<span>.</span></a><nav><a href="index.html">Home</a><a class="active" href="work.html">My Work</a><a href="contact.html">Contact</a></nav></header>
+<main class="page">
+  <div class="page-heading"><p class="eyebrow">THE PORTFOLIO</p><h1>MY WORK<span>.</span></h1><p class="muted">A collection of edits, stories and creative experiments.</p></div>
+  <div class="work-toolbar"><div><i class="status-dot"></i> PROJECT SHOWCASE <span class="muted tiny">· 4 FEATURED SLOTS</span></div><button class="btn outline small-btn" id="ownerBtn">♙ Owner Login</button></div>
+  <div id="notice" class="notice" aria-live="polite">Loading portfolio videos…</div>
+  <section class="video-grid" id="videoGrid">
+    <article class="video-card" data-slot="1"><div class="video-frame"><video controls playsinline preload="metadata"></video><div class="placeholder"><span>01</span><b>YOUR VIDEO HERE</b><small>Featured project</small></div></div><div class="video-info"><div><small>PROJECT 01</small><h3>Featured Edit</h3></div><div class="admin-controls"></div></div></article>
+    <article class="video-card" data-slot="2"><div class="video-frame"><video controls playsinline preload="metadata"></video><div class="placeholder"><span>02</span><b>YOUR VIDEO HERE</b><small>Creative project</small></div></div><div class="video-info"><div><small>PROJECT 02</small><h3>Creative Story</h3></div><div class="admin-controls"></div></div></article>
+    <article class="video-card" data-slot="3"><div class="video-frame"><video controls playsinline preload="metadata"></video><div class="placeholder"><span>03</span><b>YOUR VIDEO HERE</b><small>Reels & shorts</small></div></div><div class="video-info"><div><small>PROJECT 03</small><h3>Reels & Shorts</h3></div><div class="admin-controls"></div></div></article>
+    <article class="video-card" data-slot="4"><div class="video-frame"><video controls playsinline preload="metadata"></video><div class="placeholder"><span>04</span><b>YOUR VIDEO HERE</b><small>Latest work</small></div></div><div class="video-info"><div><small>PROJECT 04</small><h3>Latest Creation</h3></div><div class="admin-controls"></div></div></article>
+  </section>
+  <p class="storage-note">Videos are hosted online, so visitors can watch them from their own devices.</p>
+  <input type="file" id="videoPicker" accept="video/*" hidden>
+  <footer><span>© <span class="year"></span> ABISHEK</span><span>KEEP CREATING.</span></footer>
+</main>
+<div class="modal-backdrop" id="loginModal" hidden><section class="login-modal" role="dialog" aria-modal="true" aria-labelledby="loginTitle">
+  <button class="modal-close" id="closeModal" aria-label="Close">×</button><p class="eyebrow">PRIVATE ACCESS</p><h2 id="loginTitle">OWNER LOGIN<span>.</span></h2>
+  <form id="loginForm"><label>Owner password<input type="password" id="ownerPassword" autocomplete="current-password" required placeholder="Enter owner password"></label><button class="btn gold full" type="submit">Unlock Owner Access ↗</button></form>
+  <p class="login-error" id="loginError" aria-live="polite"></p><p class="tiny muted">Only the owner password can upload, replace or delete videos.</p>
+</section></div>
+<script src="app.js"></script></body></html>
